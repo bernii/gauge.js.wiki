@@ -1,4 +1,4 @@
-# Welcome to the gauge.js wiki!
+Welcome to the gauge.js wiki!
 
 ## Basic Tutorials
 
