@@ -25,4 +25,6 @@ Additional tips:
 ### How to position the text value. 
 In my case I used a DIV that contained both the canvas and another div for the text. I wanted to have the div centered horizontally and be able to move it across the vertical axis.
 -horizontal centering using flex:
-   -set the parent div to:
+   -set the parent div to: ` display: flex;justify-content: center;'
+-vertical positioning:
+   -set the text div/span to: `position:absolute` and play with the top property in %
