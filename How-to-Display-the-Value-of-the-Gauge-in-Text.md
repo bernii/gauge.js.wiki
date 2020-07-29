@@ -30,3 +30,23 @@ In my case I used a DIV that contained both the canvas and another div for the t
 
 -vertical positioning: set the text div/span to:
  `position:absolute` and play with the top property in %
+
+### Another method for text value positioning
+Use a table, eg.
+```
+<table>
+  <tr>
+    <td><canvas id="gauge-foobar"></canvas></td>
+    <td><canvas id="gauge-quux"></canvas></td>
+    <td><canvas id="gauge-zorkmid"></canvas></td>
+  </tr>
+  <tr>
+    <td><output id="value-foobar"></output> foobars</td>
+    <td><output id="value-quux"></output> quuxes</td>
+    <td><output id="value-zorkmid"></output> zorkmids</td>
+  </tr>
+
+</table>
+```
+
+At which point you have 3 gauges for displaying your `foobar`s, `quux`es, and `zorkmid`s; with their values and units below. 
